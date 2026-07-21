@@ -1,0 +1,1 @@
+print("seja is beautiful")
