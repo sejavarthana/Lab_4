@@ -1,2 +1,2 @@
-def calculate_marks():
-    print("Student Marks Module")
+def calculate_average():
+    print("Average calculated")
